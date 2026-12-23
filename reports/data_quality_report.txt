@@ -1,0 +1,37 @@
+TOURISM EXPERIENCE ANALYTICS - DATA QUALITY REPORT
+=======================================================
+Source transaction rows: 52,930
+Master dataset rows: 52,930
+Master dataset columns: 27
+Duplicate transaction IDs: 0
+Unmatched visitor records: 0
+Unmatched attraction records: 0
+
+Missing values by column:
+TransactionId                      0
+UserId                             0
+VisitYear                          0
+VisitMonth                         0
+VisitMode                          0
+AttractionId                       0
+Rating                             0
+VisitModeLabel                     0
+ContinentId                        0
+RegionId                           0
+CountryId_x                        0
+CityId_x                           8
+CityName                           8
+Country                            0
+Region                             0
+Continent                          0
+AttractionCityId                   0
+AttractionTypeId                   0
+Attraction                         0
+AttractionAddress                  0
+AttractionCategory                 0
+CityId_y                           0
+AttractionCityName                 0
+AttractionCountryId                0
+CountryId_y                        0
+AttractionCountry                  0
+PotentialGeographyInconsistency    0

@@ -1,0 +1,7 @@
+{
+    "accuracy": 0.45399584356697525,
+    "macro_f1": 0.37617638047179625,
+    "weighted_f1": 0.4577229529073563,
+    "classification_report": "              precision    recall  f1-score   support\n\n    Business       0.21      0.30      0.24       125\n     Couples       0.54      0.53      0.54      4324\n      Family       0.51      0.48      0.49      3043\n     Friends       0.34      0.34      0.34      2189\n        Solo       0.23      0.30      0.26       905\n\n    accuracy                           0.45     10586\n   macro avg       0.37      0.39      0.38     10586\nweighted avg       0.46      0.45      0.46     10586\n",
+    "test_records": 10586
+}

@@ -1,0 +1,39 @@
+{
+    "classification": {
+        "target": "VisitModeLabel",
+        "features": [
+            "VisitYear",
+            "VisitMonth",
+            "Continent",
+            "Region",
+            "Country",
+            "CityName",
+            "Attraction",
+            "AttractionCategory",
+            "AttractionCityName",
+            "AttractionCountry"
+        ],
+        "accuracy": 0.4381258265633856,
+        "macro_f1": 0.3578954910072759,
+        "weighted_f1": 0.4433749274355721
+    },
+    "regression": {
+        "target": "Rating",
+        "features": [
+            "VisitYear",
+            "VisitMonth",
+            "VisitModeLabel",
+            "Continent",
+            "Region",
+            "Country",
+            "CityName",
+            "Attraction",
+            "AttractionCategory",
+            "AttractionCityName",
+            "AttractionCountry"
+        ],
+        "mae": 0.716660947761969,
+        "rmse": 0.960671502886509,
+        "r2": 0.020095700968956853
+    }
+}

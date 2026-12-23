@@ -25,3 +25,13 @@ env/
 
 # Logs
 *.log
+
+# Temporary and backup files
+*.save
+app_backup.py
+
+# Large trained model artifacts
+src/models/artifacts/*.joblib
+
+# Python cache directories
+__pycache__/

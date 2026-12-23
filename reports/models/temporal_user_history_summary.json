@@ -1,0 +1,26 @@
+{
+    "training_records": 46206,
+    "testing_records": 6724,
+    "training_years": "2013-2018",
+    "testing_years": "2019-2022",
+    "results": [
+        {
+            "Model": "Baseline Random Forest",
+            "Accuracy": 0.41582391433670435,
+            "Macro_F1": 0.28205636965025416,
+            "Weighted_F1": 0.4227684337731321
+        },
+        {
+            "Model": "Historical Random Forest",
+            "Accuracy": 0.4364961332540155,
+            "Macro_F1": 0.3045408586425144,
+            "Weighted_F1": 0.4402327924444323
+        },
+        {
+            "Model": "Historical Majority Baseline",
+            "Accuracy": 0.42995240928019035,
+            "Macro_F1": 0.21881514478502284,
+            "Weighted_F1": 0.32732075833162994
+        }
+    ]
+}
